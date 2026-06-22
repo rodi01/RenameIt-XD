@@ -24,7 +24,7 @@
     "package": "npm run build:prod; xdpm package"
   },
   "devDependencies": {
-    "@babel/core": "^7.9.6",
+    "@babel/core": "^7.29.6",
     "eslint-config-airbnb": "^18.1.0",
     "is-blank": "^2.1.0",
     "is-number": "^7.0.0",
